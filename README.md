@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # VulnChain: AI-Assisted Vulnerability Reconnaissance
 
 VulnChain is a powerful and flexible tool designed to leverage the power of AI and various security databases to analyze and prioritize potential vulnerabilities in your system. Using large language models, VulnChain takes recon data and provides an intelligent summary of likely vulnerabilities, helping you to understand where to focus your remediation efforts.
